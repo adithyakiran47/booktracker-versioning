@@ -1,0 +1,102 @@
+/* Global Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Container */
+.app-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Input Fields */
+input {
+  padding: 10px;
+  margin: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  width: 180px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #007bff;
+  box-shadow: 0px 0px 5px rgba(0, 123, 255, 0.4);
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:first-of-type {
+  background: #28a745;
+  color: white;
+}
+
+button:nth-of-type(2) {
+  background: #007bff;
+  color: white;
+}
+
+button:nth-of-type(3) {
+  background: #dc3545;
+  color: white;
+}
+
+/* Book List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 12px 0;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #f1faff;
+  border-color: #007bff;
+}
+
+li strong {
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+li em {
+  font-style: normal;
+  font-weight: bold;
+  color: #ff9800;
+}

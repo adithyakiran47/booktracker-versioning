@@ -47,3 +47,8 @@ app.put("/books/:id", async (req, res) => {
 });
 
 app.listen(5000, () => console.log("✅ Server running on http://localhost:5000"));
+
+
+//C:\Users\spart\Downloads\book-tracker-app>cd backend
+
+//C:\Users\spart\Downloads\book-tracker-app\backend>npm run dev
